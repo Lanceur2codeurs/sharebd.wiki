@@ -1,1 +1,1 @@
-Support de cours sur les base de données en Symfony
+Support de cours sur les bases de données en Symfony
