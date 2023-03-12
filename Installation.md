@@ -1,10 +1,10 @@
-## Installation
-git clone 
+## Installation sur le nuage pédagogique
+git clone git@github.com:Lanceur2codeurs/sharebd.git
 
 Dans votre projet :
-> composer install
-> cp .env .env.local
-> Configurer la base de données dans le .env.local
+* composer install
+* cp .env .env.local
+* Configurer la base de données dans le .env.local
 
 Puis
 * php bin/console doctrine:database:create
